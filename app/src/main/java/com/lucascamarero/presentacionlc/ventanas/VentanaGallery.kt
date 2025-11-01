@@ -38,7 +38,7 @@ import androidx.navigation.NavController
 import com.lucascamarero.presentacionlc.R
 
 // Tarea optativa 1: INTENT para elegir y compartir imágenes del móvil
-// Tarea optativa 2: DATA CLASS y MESSAGE CARD
+// Tarea optativa 2: DATA CLASS
 @Composable
 fun VentanaGallery(navController: NavController) {
 
